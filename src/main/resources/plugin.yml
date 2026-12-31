@@ -1,0 +1,68 @@
+name
+:
+SimpleRaidPlugin
+
+Copy path
+version
+:
+1
+
+Copy path
+main
+:
+me.raid.simpleteam.SimpleRaidPlugin
+
+Copy path
+api-version
+:
+1.20
+
+Copy path
+
+commands
+:
+
+Copy path
+
+team
+:
+
+Copy path
+description
+:
+두 플레이어를 팀으로 묶습니다.
+
+Copy path
+usage
+:
+/team <플레이어1>,<플레이어2>
+
+Copy path
+
+unteam
+:
+
+Copy path
+description
+:
+두 플레이어의 팀을 해체합니다.
+
+Copy path
+usage
+:
+/unteam <플레이어1>,<플레이어2>
+
+Copy path
+
+top
+:
+
+Copy path
+description
+:
+현재 위치의 가장 높은 지상으로 이동합니다.
+
+Copy path
+usage
+:
+/top
